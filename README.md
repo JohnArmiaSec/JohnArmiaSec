@@ -63,6 +63,11 @@ Policy Writing
 
 ---
 
+<h3 align="center">Languages and Tools:</h3>
+<p align="center"><img src="./tools.svg" alt="Fortinet, Cisco, Huawei, Splunk, Elastic, Kibana, Wireshark, Nmap, Nessus, Zeek, Scapy, MITRE ATT&CK, Python, Bash, Linux" width="596"/></p>
+
+---
+
 ## 🚀 Featured Project
 
 ### 🤖 [AI-Powered Real-Time Intrusion Detection System](https://github.com/John23ee/PHANTOM-IDS)
